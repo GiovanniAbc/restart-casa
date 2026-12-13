@@ -1,6 +1,16 @@
 # Restart Casa
 
-Web app gratuita e statica per allenarsi a casa: 4 giorni di esercizi a corpo libero, spunte per esercizio/giro, timer recuperi e cronometro della sessione.
+Web app gratuita e statica per la sfida progressiva di 30 giorni: 3 circuiti di forza (lunedì, mercoledì, venerdì) e 2 camminate (martedì, sabato), con spunte per serie/giro, timer dei recuperi e cronometro della sessione. Giovedì e domenica sono di riposo. Il traguardo della quarta settimana è 50 flessioni totali (25 classiche + 25 facilitate), 50 crunch e 50 squat per circuito completo, se ben tollerato.
+
+## Programma 30 giorni
+
+- Settimana 1: 12 flessioni classiche, 20 crunch, 30 squat per seduta di forza.
+- Settimana 2: 16 flessioni classiche, 30 crunch, 40 squat.
+- Settimana 3: 20 flessioni classiche + 12 facilitate, 40 crunch, 50 squat.
+- Settimana 4: 25 flessioni classiche + 25 facilitate, 50 crunch, 50 squat.
+- Giorni 29–30: recupero e verifica finale delle flessioni classiche dopo almeno 48 ore senza lavoro intenso di spinta.
+
+Il numero di serie è un obiettivo progressivo, non obbligatorio. La versione precedente continua ad avere i propri dati locali separati; la nuova sfida usa una chiave localStorage distinta.
 
 ## Pubblicare su GitHub Pages (piano Free)
 

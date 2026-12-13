@@ -1,10 +1,11 @@
 // Cache statico per usare Restart Casa anche senza rete dopo la prima apertura.
 const SCOPE = self.registration.scope;
 const CACHE_PREFIX = 'restart-casa:' + SCOPE + ':';
-const CACHE = CACHE_PREFIX + 'v9';
+const CACHE = CACHE_PREFIX + 'v10';
 const FILES = [
   new URL('./', SCOPE).href,
   new URL('./index.html', SCOPE).href,
+  new URL('./challenge30.js', SCOPE).href,
   new URL('./manifest.webmanifest', SCOPE).href,
   new URL('./icons/icon-192.png', SCOPE).href,
   new URL('./icons/icon-512.png', SCOPE).href,
